@@ -1,0 +1,715 @@
+﻿bank_name,date,downtime_in_hours,Sum of id,Sum of incident_count,product_name
+Airtel Payment Bank,2023-02-28,02:23,28,1,UPI
+Airtel Payment Bank,2025-03-31,00:35,500,1,UPI
+Airtel Payments Bank,2023-04-30,08:33,65,1,UPI
+Airtel Payments Bank,2023-05-31,04:36,95,2,UPI
+Airtel Payments Bank,2023-06-30,08:08,106,2,UPI
+Airtel Payments Bank,2023-07-31,08:08,119,3,UPI
+Airtel Payments Bank,2023-08-31,03:38,140,2,UPI
+Airtel Payments Bank,2023-11-30,01:21,208,1,UPI
+Airtel Payments Bank,2023-12-31,10:55,231,4,UPI
+Airtel Payments Bank,2024-01-31,12:55,242,4,UPI
+Airtel Payments Bank,2024-04-30,00:44,291,1,UPI
+Airtel Payments Bank,2024-06-30,04:32,333,1,UPI
+Airtel Payments Bank,2024-07-31,01:13,343,1,UPI
+Airtel Payments Bank,2024-09-30,00:48,397,1,UPI
+Airtel Payments Bank,2024-11-30,06:25,432,1,UPI
+Airtel Payments Bank,2025-01-31,01:39,457,1,UPI
+Airtel Payments Bank,2025-02-28,42:04,476,6,UPI
+Airtel Payments Bank,2025-04-30,01:47,504,2,UPI
+Airtel Payments Bank,2025-06-30,01:51,528,1,UPI
+Airtel Payments Bank,2025-09-30,18:58,594,1,UPI
+Airtel Payments Bank,2025-11-30,01:00,631,1,UPI
+Airtel Payments Bank,2026-05-31,00:58,731,1,UPI
+Airtel Payments Bank,2026-07-31,02:28,765,2,UPI
+Andhra Pradesh Gamen Vikas Bank,2024-08-31,17:12,377,1,IMPS
+Andhra Pradesh Grameen Vikas Bank,2023-02-28,13:59,27,2,UPI
+Andhra Pradesh Grameena Bank (Erstwhile Andhra Pragathi Grameena Bank),2025-08-31,04:13,575,1,UPI
+Andhra Pradesh Grameena Vikas Bank,2024-07-31,23:59,344,1,UPI
+Andhra Pradesh Grameena Vikas Bank,2024-07-31,47:58,354,2,IMPS
+Andhra Pragathi Grameena Bank,2023-07-31,18:15,115,1,UPI
+Andhra Pragathi Grameena Bank,2024-06-30,03:45,334,1,UPI
+Andhra Pragathi Grameena Bank,2024-07-31,47:58,345,2,UPI
+Andhra Pragathi Grameena Bank,2024-10-31,12:00,406,1,UPI
+Andhra Pragathi Grameena Bank,2025-06-30,10:57,529,2,UPI
+Andhra Pragati Gramin Bank,2023-02-28,10:34,32,3,UPI
+Andhra Pragati Gramin Bank,2024-07-31,23:59,355,1,IMPS
+Andhra Pragati Gramin Bank,2025-01-31,04:28,458,1,UPI
+Assam Gramin Vikash Bank,2024-09-30,21:45,403,1,IMPS
+Au Small Finance Bank,2025-01-31,02:37,459,1,UPI
+Au Small Finance Bank,2025-08-31,08:23,576,1,UPI
+Au Small Finance Bank,2025-10-31,07:16,610,2,UPI
+Au Small Finance Bank,2026-01-31,01:10,666,1,UPI
+Axis Bank,2023-03-31,01:04,39,1,UPI
+Axis Bank,2024-01-31,02:07,241,2,UPI
+Axis Bank,2025-06-30,03:03,531,1,UPI
+Bandhan Bank Limited,2023-03-31,06:55,38,1,UPI
+Bandhan Bank Limited,2023-04-30,03:07,81,1,UPI
+Bandhan Bank Limited,2024-01-31,40:13,243,4,UPI
+Bandhan Bank Limited,2024-02-29,27:23,266,2,UPI
+Bandhan Bank Limited,2024-11-30,03:22,433,1,UPI
+Bandhan Bank Limited,2025-01-31,08:26,462,1,UPI
+Bandhan Bank Limited,2025-01-31,17:56,454,2,IMPS
+Bandhan Bank Limited,2025-02-28,03:13,477,1,UPI
+Bandhan Bank Limited,2025-03-31,24:49,487,2,UPI
+Bank Of Baroda,2023-02-28,09:26,26,4,UPI
+Bank Of Baroda,2023-03-31,03:06,35,2,UPI
+Bank Of Baroda,2023-05-31,03:08,99,2,UPI
+Bank Of Baroda,2023-07-31,00:34,120,1,UPI
+Bank Of Baroda,2023-08-31,06:07,142,4,UPI
+Bank Of Baroda,2023-09-30,01:47,162,2,UPI
+Bank Of Baroda,2023-10-31,05:30,179,3,UPI
+Bank Of Baroda,2023-12-31,02:53,232,1,UPI
+Bank Of Baroda,2023-12-31,13:16,217,2,NFS
+Bank Of Baroda,2024-02-29,10:12,265,6,UPI
+Bank Of Baroda,2024-03-31,04:22,283,4,UPI
+Bank Of Baroda,2024-04-30,08:44,292,5,UPI
+Bank Of Baroda,2024-05-31,03:34,321,3,UPI
+Bank Of Baroda,2024-07-31,08:53,346,3,UPI
+Bank Of Baroda,2024-08-31,03:03,384,2,UPI
+Bank Of Baroda,2025-01-31,01:17,463,2,UPI
+Bank Of Baroda,2025-05-31,01:09,520,1,UPI
+Bank Of Baroda,2025-07-31,01:29,556,1,UPI
+Bank Of Baroda,2025-09-30,02:12,590,1,UPI
+Bank Of Baroda,2025-12-31,01:11,643,1,UPI
+Bank Of Baroda,2026-06-30,03:53,746,3,UPI
+Bank Of Baroda,2026-07-31,02:58,763,2,UPI
+Bank Of India,2023-02-28,03:22,24,2,UPI
+Bank Of India,2023-03-31,02:40,36,4,UPI
+Bank Of India,2023-05-31,05:49,98,1,NFS
+Bank Of India,2023-05-31,08:10,93,1,UPI
+Bank Of India,2023-05-31,08:20,97,1,IMPS
+Bank Of India,2023-08-31,01:44,143,1,UPI
+Bank Of India,2023-10-31,01:22,180,1,UPI
+Bank Of India,2023-11-30,35:18,206,6,UPI
+Bank Of India,2024-02-29,04:42,264,3,UPI
+Bank Of India,2024-03-31,00:39,282,1,UPI
+Bank Of India,2024-04-30,04:31,293,4,UPI
+Bank Of India,2024-05-31,08:21,319,8,UPI
+Bank Of India,2024-06-30,01:02,335,1,UPI
+Bank Of India,2024-07-31,03:30,362,2,UPI
+Bank Of India,2024-08-31,02:56,385,2,UPI
+Bank Of India,2024-10-31,03:40,407,3,UPI
+Bank Of India,2024-11-30,21:37,434,3,UPI
+Bank Of India,2025-02-28,09:23,478,4,UPI
+Bank Of India,2025-03-31,01:53,493,2,UPI
+Bank Of India,2025-04-30,09:57,512,6,UPI
+Bank Of India,2025-05-31,05:24,518,6,UPI
+Bank Of India,2025-06-30,06:17,532,5,UPI
+Bank Of India,2025-07-31,14:42,555,7,UPI
+Bank Of India,2025-08-31,36:25,577,14,UPI
+Bank Of India,2025-09-30,00:44,588,1,UPI
+Bank Of India,2025-10-31,01:36,611,1,UPI
+Bank Of India,2025-11-30,02:51,612,3,UPI
+Bank Of India,2025-12-31,01:00,651,1,UPI
+Bank Of India,2026-02-28,14:33,686,3,UPI
+Bank Of India,2026-03-31,01:40,700,2,UPI
+Bank Of India,2026-06-30,00:38,745,1,UPI
+Bank Of India,2026-07-31,04:01,762,4,UPI
+Bank Of India,2026-09-30,01:48,783,1,UPI
+Bank Of Maharashtra,2023-02-28,01:08,23,1,UPI
+Bank Of Maharashtra,2023-03-31,13:40,56,2,NFS
+Bank Of Maharashtra,2023-03-31,21:27,40,5,UPI
+Bank Of Maharashtra,2023-04-30,03:16,80,1,UPI
+Bank Of Maharashtra,2023-05-31,02:52,84,1,UPI
+Bank Of Maharashtra,2023-07-31,16:56,128,2,UPI
+Bank Of Maharashtra,2023-09-30,05:33,163,2,UPI
+Bank Of Maharashtra,2023-12-31,00:52,224,1,UPI
+Bank Of Maharashtra,2024-01-31,01:42,244,1,UPI
+Bank Of Maharashtra,2024-02-29,16:52,269,3,UPI
+Bank Of Maharashtra,2024-03-31,22:22,277,6,UPI
+Bank Of Maharashtra,2024-04-30,03:06,294,1,UPI
+Bank Of Maharashtra,2024-05-31,05:12,320,1,UPI
+Bank Of Maharashtra,2024-10-31,01:20,408,1,UPI
+Bank Of Maharashtra,2025-02-28,09:04,473,1,NFS
+Bank Of Maharashtra,2026-03-31,06:11,693,1,UPI
+Bank Of Maharashtra,2026-04-30,01:56,713,1,UPI
+Bank Of Maharashtra,2026-05-31,05:56,717,1,UPI
+Bank Of Maharashtra,2026-06-30,01:00,744,1,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2025-08-31,48:15,562,3,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2025-09-30,88:56,587,4,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2025-10-31,09:13,599,1,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2025-11-30,05:30,614,2,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2025-12-31,05:38,650,2,UPI
+Baroda U.p. Bank (Erstwhile Baroda Uttar Pradesh Gramin Bank),2026-02-28,03:09,685,1,UPI
+Baroda Up Gramin Bank,2023-11-30,09:33,194,1,UPI
+Baroda Up Gramin Bank,2023-12-31,06:22,229,1,UPI
+Baroda Up Gramin Bank,2023-12-31,85:57,230,8,UPI
+Baroda Up Gramin Bank,2024-01-31,205:15,245,11,UPI
+Baroda Up Gramin Bank,2024-04-30,06:52,295,1,UPI
+Baroda Up Gramin Bank,2024-06-30,04:50,336,1,UPI
+Baroda Up Gramin Bank,2024-11-30,03:12,437,1,UPI
+Baroda Up Gramin Bank,2025-01-31,03:02,464,2,UPI
+Baroda Uttar Pradesh Gramin Bank,2025-03-31,05:18,496,2,UPI
+Baroda Uttar Pradesh Gramin Bank,2025-05-31,01:11,517,1,UPI
+Canara Bank,2023-02-28,01:15,22,1,UPI
+Canara Bank,2023-02-28,17:44,14,2,IMPS
+Canara Bank,2023-03-31,00:37,41,1,UPI
+Canara Bank,2023-04-30,02:29,79,1,UPI
+Canara Bank,2023-05-31,00:45,86,1,UPI
+Canara Bank,2023-06-30,06:25,109,1,UPI
+Canara Bank,2023-07-31,00:40,121,1,UPI
+Canara Bank,2023-08-31,02:15,146,2,UPI
+Canara Bank,2023-08-31,16:44,145,3,IMPS
+Canara Bank,2023-11-30,01:52,199,2,UPI
+Canara Bank,2024-01-31,02:05,246,1,UPI
+Canara Bank,2024-03-31,00:37,281,1,UPI
+Canara Bank,2024-05-31,06:31,312,5,UPI
+Canara Bank,2024-06-30,03:46,337,3,UPI
+Canara Bank,2024-07-31,02:53,348,1,UPI
+Canara Bank,2024-08-31,04:26,387,2,UPI
+Canara Bank,2024-10-31,01:32,409,1,UPI
+Canara Bank,2024-11-30,01:24,436,2,UPI
+Canara Bank,2024-12-31,04:39,440,3,UPI
+Canara Bank,2025-01-31,01:34,465,2,UPI
+Canara Bank,2025-04-30,02:49,513,2,UPI
+Canara Bank,2025-06-30,01:11,533,2,UPI
+Canara Bank,2025-07-31,17:02,554,2,UPI
+Canara Bank,2025-08-31,02:02,578,2,UPI
+Canara Bank,2025-08-31,02:26,559,1,IMPS
+Canara Bank,2025-09-30,01:43,584,2,UPI
+Canara Bank,2025-11-30,05:33,615,3,UPI
+Canara Bank,2025-12-31,06:13,649,4,UPI
+Canara Bank,2026-01-31,02:38,665,2,UPI
+Canara Bank,2026-03-31,01:21,699,1,NFS
+Canara Bank,2026-04-30,01:15,714,1,UPI
+Canara Bank,2026-08-31,02:28,776,2,UPI
+Central Bank Of India,2023-03-31,01:22,42,1,UPI
+Central Bank Of India,2023-04-30,01:33,78,1,UPI
+Central Bank Of India,2023-06-30,07:57,107,2,UPI
+Central Bank Of India,2023-08-31,01:22,148,1,UPI
+Central Bank Of India,2023-09-30,07:27,170,3,UPI
+Central Bank Of India,2023-09-30,15:12,167,2,IMPS
+Central Bank Of India,2023-10-31,02:20,181,1,UPI
+Central Bank Of India,2023-12-31,14:13,212,1,IMPS
+Central Bank Of India,2024-01-31,10:24,248,3,UPI
+Central Bank Of India,2024-02-29,35:12,262,9,UPI
+Central Bank Of India,2024-03-31,06:50,280,4,UPI
+Central Bank Of India,2024-04-30,08:35,296,6,UPI
+Central Bank Of India,2024-05-31,01:07,323,1,UPI
+Central Bank Of India,2024-06-30,14:17,338,2,UPI
+Central Bank Of India,2024-07-31,01:44,347,1,UPI
+Central Bank Of India,2024-09-30,04:13,396,1,UPI
+Central Bank Of India,2024-10-31,02:36,410,1,UPI
+Central Bank Of India,2024-11-30,05:46,438,2,UPI
+Central Bank Of India,2025-01-31,07:22,466,1,UPI
+Central Bank Of India,2025-04-30,02:38,511,1,UPI
+Central Bank Of India,2025-07-31,01:12,553,1,UPI
+Central Bank Of India,2025-08-31,04:13,564,2,UPI
+Central Bank Of India,2025-10-31,01:06,598,1,UPI
+Central Bank Of India,2025-11-30,01:15,616,1,UPI
+Central Bank Of India,2025-12-31,03:01,648,2,UPI
+Central Bank Of India,2026-02-28,01:50,681,2,UPI
+Central Bank Of India,2026-03-31,03:52,688,3,UPI
+Central Bank Of India,2026-04-30,13:21,704,4,UPI
+Central Bank Of India,2026-05-31,06:58,728,3,UPI
+Central Bank Of India,2026-06-30,10:00,743,1,UPI
+Central Bank Of India,2026-07-31,14:01,761,4,UPI
+Central Bank Of India,2026-08-31,10:26,767,6,UPI
+Chaitanya Godavari Grameen Bank,2026-02-28,03:43,680,1,UPI
+Chattisgarh Rajya Gramin Bank,2024-07-31,23:59,356,1,IMPS
+Chattisgarh Rajya Gramin Bank,2024-08-31,17:12,374,1,IMPS
+Chhattisgarh Rajya Gramin Bank,2024-07-31,47:58,367,2,UPI
+Chhattisgarh Rajya Gramin Bank,2024-09-30,18:04,399,1,UPI
+Cosmos Bank,2023-02-28,14:31,21,1,UPI
+Esaf Small Finance Bank,2024-01-31,13:29,249,1,UPI
+Esaf Small Finance Bank,2024-02-29,13:14,263,1,UPI
+Esaf Small Finance Bank,2025-03-31,13:48,495,1,UPI
+Federal Bank,2023-02-28,01:43,20,1,UPI
+Federal Bank,2023-06-30,02:24,108,1,UPI
+Federal Bank,2023-11-30,01:54,200,1,UPI
+Federal Bank,2024-05-31,02:48,322,1,UPI
+Federal Bank,2025-01-31,01:17,461,1,UPI
+Federal Bank,2025-08-31,00:57,563,1,UPI
+Federal Bank,2026-08-31,04:08,777,2,UPI
+Fino Payments Bank,2023-02-28,40:49,19,6,UPI
+Fino Payments Bank,2023-07-31,09:43,122,4,UPI
+Fino Payments Bank,2023-08-31,02:43,147,1,UPI
+Fino Payments Bank,2023-09-30,00:51,151,1,UPI
+Fino Payments Bank,2023-10-31,03:09,182,2,UPI
+Fino Payments Bank,2023-11-30,01:06,201,1,UPI
+Fino Payments Bank,2024-01-31,01:06,250,1,UPI
+Fino Payments Bank,2024-03-31,02:10,279,2,UPI
+Fino Payments Bank,2025-08-31,02:09,579,1,UPI
+Fino Payments Bank,2025-09-30,03:39,581,3,UPI
+Fino Payments Bank,2025-10-31,07:27,601,4,UPI
+Fino Payments Bank,2025-11-30,13:30,617,5,UPI
+Fino Payments Bank,2025-12-31,02:12,647,2,UPI
+Fino Payments Bank,2026-01-31,01:22,664,1,UPI
+Fino Payments Bank,2026-02-28,09:46,682,1,NFS
+Fino Payments Bank,2026-05-31,01:41,720,1,UPI
+Fino Payments Bank,2026-06-30,02:27,742,2,UPI
+Fino Payments Bank,2026-08-31,01:24,778,1,UPI
+HDFC Bank,2023-02-28,02:19,3,1,UPI
+HDFC Bank,2023-03-31,01:24,60,1,IMPS
+HDFC Bank,2023-03-31,05:02,43,4,UPI
+HDFC Bank,2023-04-30,02:29,77,1,UPI
+HDFC Bank,2023-08-31,04:46,149,2,UPI
+HDFC Bank,2023-09-30,05:50,169,4,UPI
+HDFC Bank,2023-10-31,00:35,183,1,UPI
+HDFC Bank,2023-12-31,01:04,228,1,UPI
+HDFC Bank,2024-01-31,17:20,235,1,IMPS
+HDFC Bank,2024-02-29,03:27,256,1,UPI
+HDFC Bank,2024-06-30,00:56,339,1,UPI
+HDFC Bank,2024-12-31,00:58,445,1,UPI
+HDFC Bank,2025-12-31,02:58,646,1,UPI
+HDFC Bank,2026-01-31,00:56,655,1,UPI
+HDFC Bank,2026-02-28,03:31,679,1,UPI
+HDFC Bank Credit Card HCB,2026-05-31,04:32,726,1,UPI
+ICICI Bank,2023-03-31,09:44,44,5,UPI
+ICICI Bank,2023-04-30,01:00,76,1,UPI
+ICICI Bank,2023-05-31,06:27,87,3,UPI
+ICICI Bank,2023-06-30,08:55,103,1,IMPS
+ICICI Bank,2023-06-30,14:43,114,4,UPI
+ICICI Bank,2023-08-31,02:54,139,3,UPI
+ICICI Bank,2023-09-30,01:55,168,1,UPI
+ICICI Bank,2023-10-31,03:19,184,2,UPI
+ICICI Bank,2023-12-31,01:41,227,1,UPI
+ICICI Bank,2024-02-29,01:37,270,1,UPI
+ICICI Bank,2024-11-30,01:05,429,1,UPI
+ICICI Bank,2024-12-31,00:45,442,1,UPI
+ICICI Bank,2025-04-30,00:35,515,1,UPI
+ICICI Bank,2025-08-31,03:34,565,2,UPI
+ICICI Bank,2026-01-31,05:01,662,3,UPI
+ICICI Bank,2026-03-31,01:44,689,2,UPI
+ICICI Bank,2026-07-31,01:00,760,1,UPI
+ICICI Bank,2026-09-30,09:08,784,3,UPI
+IDBI Bank,2023-02-28,03:00,1,2,UPI
+IDBI Bank,2023-03-31,54:14,45,14,UPI
+IDBI Bank,2023-08-31,05:25,141,2,UPI
+IDBI Bank,2023-10-31,02:47,190,1,UPI
+IDBI Bank,2023-11-30,03:53,203,3,UPI
+IDBI Bank,2023-12-31,01:43,226,1,UPI
+IDBI Bank,2024-01-31,09:59,251,5,UPI
+IDBI Bank,2024-02-29,32:28,254,9,UPI
+IDBI Bank,2024-03-31,04:02,278,3,UPI
+IDBI Bank,2024-04-30,02:09,297,1,UPI
+IDBI Bank,2024-09-30,02:12,394,2,UPI
+IDBI Bank,2025-05-31,01:58,521,1,UPI
+IDBI Bank,2025-08-31,07:25,570,1,UPI
+IDBI Bank,2025-09-30,01:20,582,1,UPI
+IDBI Bank,2025-10-31,02:55,600,1,UPI
+IDBI Bank,2026-03-31,03:33,690,1,UPI
+IDBI Bank,2026-05-31,02:56,723,2,UPI
+IDBI Bank,2026-07-31,02:58,766,2,UPI
+IDBI Bank,2026-09-30,05:53,780,1,NFS
+IDBI Bank,2026-09-30,07:49,785,1,UPI
+IDFC Bank Ltd,2023-02-28,09:24,29,3,UPI
+IDFC Bank Ltd,2023-03-31,07:12,46,2,UPI
+IDFC First Bank Ltd,2023-11-30,86:36,193,4,IMPS
+India Post Payment Bank,2023-03-31,43:01,47,18,UPI
+India Post Payment Bank,2023-03-31,56:25,61,4,IMPS
+India Post Payment Bank,2023-07-31,10:47,123,3,UPI
+India Post Payment Bank,2023-08-31,10:10,130,4,UPI
+India Post Payment Bank,2024-05-31,03:24,309,1,UPI
+India Post Payment Bank,2024-08-31,03:02,383,1,UPI
+India Post Payments Bank Limited,2023-02-28,125:00,30,21,UPI
+India Post Payments Bank Limited,2023-04-30,109:31,75,27,UPI
+India Post Payments Bank Limited,2023-05-31,20:41,88,4,UPI
+India Post Payments Bank Limited,2023-06-30,64:23,110,11,UPI
+India Post Payments Bank Limited,2023-07-31,14:37,124,4,UPI
+India Post Payments Bank Limited,2023-07-31,23:59,117,2,IMPS
+India Post Payments Bank Limited,2023-08-31,05:21,144,1,IMPS
+India Post Payments Bank Limited,2023-09-30,12:00,171,4,UPI
+India Post Payments Bank Limited,2023-10-31,14:02,185,2,UPI
+India Post Payments Bank Limited,2023-11-30,03:23,209,2,UPI
+India Post Payments Bank Limited,2023-12-31,28:56,218,10,UPI
+India Post Payments Bank Limited,2024-01-31,25:31,239,6,UPI
+India Post Payments Bank Limited,2024-02-29,14:17,252,2,IMPS
+India Post Payments Bank Limited,2024-02-29,19:39,267,7,UPI
+India Post Payments Bank Limited,2024-03-31,48:52,285,17,UPI
+India Post Payments Bank Limited,2024-04-30,04:00,298,3,UPI
+India Post Payments Bank Limited,2024-06-30,05:59,340,5,UPI
+India Post Payments Bank Limited,2024-07-31,20:48,370,4,UPI
+India Post Payments Bank Limited,2024-09-30,01:28,395,1,UPI
+India Post Payments Bank Limited,2024-10-31,03:42,411,2,UPI
+India Post Payments Bank Limited,2024-11-30,06:58,430,4,UPI
+India Post Payments Bank Limited,2024-12-31,21:05,443,6,UPI
+India Post Payments Bank Limited,2025-01-31,05:02,467,5,UPI
+India Post Payments Bank Limited,2025-02-28,06:07,479,5,UPI
+India Post Payments Bank Limited,2025-04-30,00:50,509,1,UPI
+India Post Payments Bank Limited,2025-05-31,01:30,522,1,UPI
+India Post Payments Bank Limited,2025-06-30,03:54,535,2,UPI
+India Post Payments Bank Limited,2025-08-31,05:34,569,5,UPI
+India Post Payments Bank Limited,2025-09-30,08:41,589,3,UPI
+India Post Payments Bank Limited,2025-10-31,02:05,609,3,UPI
+India Post Payments Bank Limited,2025-11-30,02:43,618,1,UPI
+India Post Payments Bank Limited,2025-12-31,06:10,652,3,UPI
+India Post Payments Bank Limited,2026-01-31,05:25,661,5,UPI
+India Post Payments Bank Limited,2026-02-28,04:28,678,4,UPI
+India Post Payments Bank Limited,2026-03-31,01:09,691,1,UPI
+India Post Payments Bank Limited,2026-04-30,03:36,705,3,UPI
+India Post Payments Bank Limited,2026-05-31,00:37,724,1,UPI
+India Post Payments Bank Limited,2026-07-31,02:38,754,1,UPI
+Indian Bank,2023-02-28,05:40,15,1,IMPS
+Indian Bank,2023-02-28,07:36,31,5,UPI
+Indian Bank,2023-03-31,10:48,48,5,UPI
+Indian Bank,2023-04-30,05:12,74,1,UPI
+Indian Bank,2023-06-30,03:50,111,1,UPI
+Indian Bank,2023-07-31,05:47,125,5,UPI
+Indian Bank,2023-08-31,00:33,137,1,UPI
+Indian Bank,2023-09-30,05:40,166,1,IMPS
+Indian Bank,2023-09-30,25:26,165,6,UPI
+Indian Bank,2023-11-30,00:31,198,1,UPI
+Indian Bank,2023-12-31,00:36,222,1,UPI
+Indian Bank,2024-02-29,02:29,259,2,UPI
+Indian Bank,2024-05-31,01:16,306,1,UPI
+Indian Bank,2024-10-31,00:56,413,1,UPI
+Indian Bank,2024-11-30,01:03,431,1,UPI
+Indian Bank,2024-12-31,01:27,444,1,UPI
+Indian Bank,2025-03-31,01:16,494,2,UPI
+Indian Bank,2025-05-31,03:41,523,2,UPI
+Indian Bank,2025-07-31,01:39,552,1,UPI
+Indian Bank,2025-08-31,00:39,568,1,UPI
+Indian Bank,2025-10-31,00:34,608,1,UPI
+Indian Bank,2025-11-30,00:48,619,1,UPI
+Indian Bank,2025-12-31,02:24,645,3,UPI
+Indian Bank,2026-03-31,00:39,692,1,UPI
+Indian Bank,2026-04-30,00:51,706,1,UPI
+Indian Bank,2026-05-31,02:45,718,1,NFS
+Indian Bank,2026-05-31,03:04,725,3,UPI
+Indian Bank,2026-06-30,01:17,741,1,UPI
+Indian Bank,2026-08-31,03:44,775,3,UPI
+Indian Overseas Bank,2023-04-30,02:55,73,1,UPI
+Indian Overseas Bank,2023-04-30,11:03,83,1,IMPS
+Indian Overseas Bank,2023-07-31,07:57,126,5,UPI
+Indian Overseas Bank,2023-08-31,02:47,138,1,UPI
+Indian Overseas Bank,2023-09-30,05:27,164,1,NFS
+Indian Overseas Bank,2023-09-30,07:09,152,1,UPI
+Indian Overseas Bank,2023-11-30,01:03,204,1,UPI
+Indian Overseas Bank,2023-12-31,01:42,216,1,UPI
+Indian Overseas Bank,2024-02-29,04:53,257,4,UPI
+Indian Overseas Bank,2024-03-31,14:19,276,4,UPI
+Indian Overseas Bank,2024-04-30,05:59,289,4,UPI
+Indian Overseas Bank,2024-05-31,01:15,318,1,UPI
+Indian Overseas Bank,2024-06-30,11:46,325,1,IMPS
+Indian Overseas Bank,2024-06-30,12:02,331,3,UPI
+Indian Overseas Bank,2024-08-31,13:40,386,2,UPI
+Indian Overseas Bank,2024-09-30,46:48,393,4,UPI
+Indian Overseas Bank,2024-10-31,20:33,412,4,UPI
+Indian Overseas Bank,2024-12-31,01:38,453,1,UPI
+Indian Overseas Bank,2025-06-30,02:41,536,1,UPI
+Indian Overseas Bank,2025-07-31,02:15,557,1,UPI
+Indian Overseas Bank,2025-08-31,04:05,567,2,UPI
+Indian Overseas Bank,2025-11-30,08:32,620,5,UPI
+Indian Overseas Bank,2025-12-31,07:16,636,1,NFS
+Indian Overseas Bank,2025-12-31,10:42,635,1,IMPS
+Indian Overseas Bank,2025-12-31,14:11,644,3,UPI
+Indian Overseas Bank,2026-01-31,02:33,668,1,UPI
+Indian Overseas Bank,2026-02-28,00:33,671,1,UPI
+Indian Overseas Bank,2026-06-30,03:32,740,2,UPI
+Indian Overseas Bank,2026-08-31,01:08,774,1,UPI
+Indian Overseas Bank,2026-09-30,00:45,786,1,UPI
+Indusind Bank,2023-08-31,03:11,136,1,UPI
+Indusind Bank,2023-09-30,13:40,153,2,UPI
+Indusind Bank,2024-01-31,03:02,247,1,UPI
+Indusind Bank,2025-06-30,01:40,537,1,UPI
+Indusind Bank,2025-11-30,03:48,621,1,UPI
+Indusind Bank,2026-02-28,01:20,677,1,UPI
+Indusind Bank,2026-07-31,02:23,758,1,UPI
+Jammu And Kashmir Bank,2023-02-28,13:23,18,2,UPI
+Jammu And Kashmir Bank,2023-03-31,08:14,49,2,UPI
+Jammu And Kashmir Bank,2023-04-30,22:29,72,3,UPI
+Jammu And Kashmir Bank,2023-05-31,03:11,89,1,UPI
+Jammu And Kashmir Bank,2023-09-30,03:11,154,1,UPI
+Jammu And Kashmir Bank,2023-11-30,07:16,197,2,UPI
+Jammu And Kashmir Bank,2023-12-31,11:07,215,3,UPI
+Jammu And Kashmir Bank,2024-05-31,01:34,317,1,UPI
+Jammu And Kashmir Bank,2024-07-31,23:59,357,1,IMPS
+Jammu And Kashmir Bank,2024-07-31,41:01,372,2,UPI
+Jammu And Kashmir Bank,2024-08-31,03:18,388,2,UPI
+Jammu And Kashmir Bank,2024-09-30,01:22,392,1,UPI
+Jammu And Kashmir Bank,2024-10-31,12:11,419,4,UPI
+Jammu And Kashmir Bank,2024-11-30,06:39,435,2,UPI
+Jammu And Kashmir Bank,2024-12-31,09:27,446,3,UPI
+Jammu And Kashmir Bank,2025-02-28,06:29,485,2,UPI
+Jammu And Kashmir Bank,2025-07-31,26:41,547,4,UPI
+Jammu And Kashmir Bank,2025-10-31,03:50,604,2,UPI
+Jammu And Kashmir Bank,2025-11-30,01:27,633,1,UPI
+Janata Sahakari Bank,2023-02-28,18:50,17,1,IMPS
+Jharkhand Rajya Gramin Bank,2024-07-31,23:59,369,1,UPI
+Jharkhand Rajya Gramin Bank (Erstwhile Vananchal Gramin Bank),2025-03-31,21:59,492,1,UPI
+Jio Payments Bank Ltd,2025-03-31,14:36,491,3,UPI
+Jio Payments Bank Ltd,2025-08-31,15:20,566,1,UPI
+Jio Payments Bank Ltd,2025-11-30,03:09,622,2,UPI
+Jio Payments Bank Ltd,2025-12-31,04:23,638,2,UPI
+Jio Payments Bank Ltd,2026-01-31,16:27,659,1,UPI
+Karnataka Bank,2023-02-28,02:18,13,1,UPI
+Karnataka Bank,2023-02-28,07:58,11,1,NFS
+Karnataka Bank,2023-03-31,01:56,50,1,UPI
+Karnataka Bank,2023-12-31,03:53,214,1,UPI
+Karnataka Bank,2024-11-30,06:51,422,2,UPI
+Karnataka Bank,2025-03-31,02:24,490,1,UPI
+Karnataka Bank,2025-07-31,05:51,550,1,UPI
+Karnataka Gramin Bank,2023-10-31,05:04,186,1,UPI
+Karnataka Gramin Bank,2025-04-30,08:47,510,1,UPI
+Karnataka Gramin Bank,2025-09-30,20:08,595,2,UPI
+Karnataka Gramin Bank,2025-11-30,05:35,632,1,UPI
+Karnataka Gramin Bank,2026-02-28,07:25,676,1,UPI
+Karnataka Gramin Bank (Erstwhile Pragathi Krishna Gramin Bank),2023-03-31,03:01,51,1,UPI
+Karnataka Gramin Bank (Erstwhile Pragathi Krishna Gramin Bank),2025-01-31,17:26,468,1,UPI
+Karnataka Gramin Bank (Erstwhile Pragathi Krishna Gramin Bank),2025-06-30,09:19,543,1,UPI
+Karnataka Gramin Bank (Erstwhile Pragathi Krishna Gramin Bank),2026-05-31,02:10,730,1,UPI
+Karnataka Vikas Gramin Bank,2024-07-31,31:59,368,2,UPI
+Karnataka Vikas Gramin Bank,2024-07-31,47:58,358,2,IMPS
+Karnataka Vikas Gramin Bank,2024-08-31,17:12,391,1,IMPS
+Kerala Gramin Bank,2024-11-30,03:06,428,1,UPI
+Kerala Gramin Bank,2024-12-31,11:04,447,2,UPI
+Kerala Gramin Bank,2025-03-31,04:11,488,1,UPI
+Kerala Gramin Bank,2025-09-30,07:09,583,2,UPI
+Kotak Mahindra Bank,2023-02-28,10:35,12,5,UPI
+Kotak Mahindra Bank,2023-03-31,04:52,52,5,UPI
+Kotak Mahindra Bank,2023-04-30,02:32,71,2,UPI
+Kotak Mahindra Bank,2023-05-31,15:51,90,4,UPI
+Kotak Mahindra Bank,2023-06-30,23:13,112,6,UPI
+Kotak Mahindra Bank,2023-09-30,00:46,155,1,UPI
+Kotak Mahindra Bank,2023-10-31,04:21,177,4,UPI
+Kotak Mahindra Bank,2023-12-31,04:46,213,3,UPI
+Kotak Mahindra Bank,2024-01-31,04:57,237,4,UPI
+Kotak Mahindra Bank,2024-02-29,09:51,258,6,UPI
+Kotak Mahindra Bank,2024-04-30,20:59,290,6,UPI
+Kotak Mahindra Bank,2024-05-31,02:03,316,2,UPI
+Kotak Mahindra Bank,2024-06-30,12:49,327,1,UPI
+Kotak Mahindra Bank,2024-07-31,01:02,366,1,UPI
+Kotak Mahindra Bank,2024-08-31,01:20,389,1,UPI
+Kotak Mahindra Bank,2024-09-30,07:46,398,3,UPI
+Kotak Mahindra Bank,2024-10-31,01:20,414,1,UPI
+Kotak Mahindra Bank,2024-11-30,01:27,426,1,UPI
+Kotak Mahindra Bank,2025-02-28,09:48,480,1,UPI
+Kotak Mahindra Bank,2025-08-31,00:42,560,1,UPI
+Kotak Mahindra Bank,2025-11-30,03:03,624,2,UPI
+Kotak Mahindra Bank,2026-03-31,01:40,694,1,UPI
+Kotak Mahindra Bank,2026-09-30,06:39,787,1,UPI
+Maharashtra Grameen Bank,2023-09-30,08:55,156,1,UPI
+Maharashtra Gramin Bank,2023-03-31,01:58,53,1,UPI
+Maharashtra Gramin Bank,2023-12-31,05:29,223,1,UPI
+Maharashtra Gramin Bank,2024-04-30,04:44,300,1,UPI
+Maharashtra Gramin Bank,2024-07-31,57:52,365,3,UPI
+Maharashtra Gramin Bank,2024-07-31,71:57,359,3,IMPS
+Maharashtra Gramin Bank,2024-08-31,17:12,380,1,IMPS
+Maharashtra Gramin Bank,2025-04-30,05:10,508,1,UPI
+Maharashtra Gramin Bank,2025-06-30,03:39,539,1,UPI
+Maharashtra Gramin Bank,2025-09-30,05:09,585,1,UPI
+Maharashtra Gramin Bank,2026-03-31,03:24,701,1,UPI
+Maharashtra Gramin Bank,2026-06-30,03:35,738,1,UPI
+NSDL Payements Bank.,2025-01-31,02:21,472,1,UPI
+NSDL Payments Bank Limited,2024-05-31,03:20,315,1,UPI
+NSDL Payments Bank Limited,2025-03-31,13:00,497,3,UPI
+NSDL Payments Bank Limited,2025-12-31,06:13,642,2,UPI
+NSDL Payments Bank Limited,2026-01-31,01:19,657,1,UPI
+NSDL Payments Bank Limited,2026-02-28,19:29,675,5,UPI
+NSDL Payments Bank Limited,2026-04-30,17:36,707,3,UPI
+Paytm Payments Bank Limited,2023-03-31,01:39,54,2,UPI
+Prathama U.p. Gramin Bank,2023-11-30,13:25,196,1,UPI
+Prathama U.p. Gramin Bank,2024-12-31,06:34,448,1,UPI
+Prathama U.p. Gramin Bank(erstwhile Sarva U.p. Gramin Bank),2023-10-31,09:48,187,1,UPI
+Punjab And Sind Bank,2023-04-30,42:55,69,4,UPI
+Punjab And Sind Bank,2023-08-31,09:28,135,1,UPI
+Punjab And Sind Bank,2024-02-29,05:05,260,1,UPI
+Punjab And Sind Bank,2024-03-31,08:30,274,1,UPI
+Punjab And Sind Bank,2024-04-30,59:30,301,4,UPI
+Punjab And Sind Bank,2025-10-31,19:23,607,3,UPI
+Punjab And Sind Bank,2025-11-30,08:51,625,1,UPI
+Punjab And Sind Bank,2026-01-31,10:32,670,1,UPI
+Punjab And Sind Bank,2026-06-30,18:10,737,1,UPI
+Punjab And Sind Bank,2026-08-31,05:43,773,1,UPI
+Punjab And Sind Bank,2026-09-30,02:47,788,1,UPI
+Punjab National Bank,2023-02-28,03:51,33,1,AePS
+Punjab National Bank,2023-02-28,04:03,10,2,NFS
+Punjab National Bank,2023-02-28,04:11,9,3,UPI
+Punjab National Bank,2023-03-31,01:14,55,1,UPI
+Punjab National Bank,2023-04-30,07:45,66,1,NFS
+Punjab National Bank,2023-04-30,14:56,68,3,UPI
+Punjab National Bank,2023-05-31,01:25,91,1,UPI
+Punjab National Bank,2023-06-30,02:15,113,1,UPI
+Punjab National Bank,2023-08-31,08:39,134,5,UPI
+Punjab National Bank,2023-09-30,00:30,157,1,UPI
+Punjab National Bank,2023-10-31,04:49,188,4,UPI
+Punjab National Bank,2023-11-30,04:44,192,1,IMPS
+Punjab National Bank,2023-12-31,00:42,211,1,UPI
+Punjab National Bank,2024-01-31,03:20,238,3,UPI
+Punjab National Bank,2024-04-30,05:56,302,1,UPI
+Punjab National Bank,2024-05-31,04:19,314,2,UPI
+Punjab National Bank,2024-06-30,03:15,330,2,UPI
+Punjab National Bank,2024-07-31,01:37,353,1,UPI
+Punjab National Bank,2024-10-31,00:44,415,1,UPI
+Punjab National Bank,2024-11-30,01:03,425,1,UPI
+Punjab National Bank,2024-12-31,03:20,439,1,NFS
+Punjab National Bank,2024-12-31,08:58,449,5,UPI
+Punjab National Bank,2025-01-31,00:33,469,1,UPI
+Punjab National Bank,2025-02-28,00:30,481,1,UPI
+Punjab National Bank,2025-03-31,03:41,502,4,UPI
+Punjab National Bank,2025-04-30,05:42,507,4,UPI
+Punjab National Bank,2025-05-31,01:17,524,2,UPI
+Punjab National Bank,2025-07-31,00:33,544,1,UPI
+Punjab National Bank,2025-08-31,0.115972222222222,558,1,NFS
+Punjab National Bank,2025-08-31,01:35,574,2,UPI
+Punjab National Bank,2025-10-31,00:36,606,1,UPI
+Punjab National Bank,2025-11-30,00:44,626,1,UPI
+Punjab National Bank,2025-12-31,02:11,641,1,UPI
+Punjab National Bank,2026-01-31,03:47,653,2,UPI
+Punjab National Bank,2026-02-28,03:40,674,4,UPI
+Punjab National Bank,2026-03-31,00:38,696,1,UPI
+Punjab National Bank,2026-04-30,01:40,708,1,UPI
+Punjab National Bank,2026-05-31,01:23,722,1,IMPS
+Punjab National Bank,2026-05-31,08:48,727,6,UPI
+Punjab National Bank,2026-05-31,15:35,729,1,AePS
+Punjab National Bank,2026-06-30,04:04,751,1,NFS
+Punjab National Bank,2026-06-30,09:24,736,4,UPI
+Punjab National Bank,2026-07-31,07:57,757,4,UPI
+Rajasthan Gramin Bank,2026-01-31,00:49,654,1,UPI
+Rajasthan Marudhara Gramin Bank,2023-03-31,05:28,58,2,UPI
+Rajasthan Marudhara Gramin Bank,2024-07-31,56:47,352,3,UPI
+Rajasthan Marudhara Gramin Bank,2024-07-31,71:57,360,3,IMPS
+Rajasthan Marudhara Gramin Bank,2024-08-31,17:12,376,1,IMPS
+Rajasthan Marudhara Gramin Bank,2025-02-28,03:56,482,1,UPI
+Rajasthan Marudhara Gramin Bank,2025-11-30,01:05,627,1,UPI
+Rajasthan Marudhara Gramin Bank,2025-12-31,02:36,640,2,UPI
+Rajasthan Marudhara Gramin Bank,2026-04-30,05:28,709,2,UPI
+Saraswat Co-operative Bank,2023-02-28,05:20,8,1,UPI
+Sarva Haryana Gramin Bank,2023-02-28,20:05,7,2,UPI
+Sarva Haryana Gramin Bank,2023-03-31,02:57,59,1,UPI
+Sarva Haryana Gramin Bank,2024-12-31,06:34,450,1,UPI
+Sarva Haryana Gramin Bank,2025-02-28,06:02,483,1,UPI
+Sarva Haryana Gramin Bank,2026-02-28,14:12,673,1,UPI
+Saurashtra Gramin Bank,2024-07-31,23:59,361,1,IMPS
+Saurashtra Gramin Bank,2024-08-31,17:12,373,1,IMPS
+South Indian Bank,2023-02-28,01:49,6,1,UPI
+State Bank Of India,2023-02-28,04:01,25,1,IMPS
+State Bank Of India,2023-02-28,69:25,5,27,UPI
+State Bank Of India,2023-02-28,96:40,16,12,AePS
+State Bank Of India,2023-03-31,02:54,64,1,IMPS
+State Bank Of India,2023-03-31,22:24,34,5,AePS
+State Bank Of India,2023-03-31,62:32,62,28,UPI
+State Bank Of India,2023-04-30,32:34,67,11,UPI
+State Bank Of India,2023-05-31,01:28,92,2,UPI
+State Bank Of India,2023-05-31,01:57,96,1,IMPS
+State Bank Of India,2023-06-30,03:11,104,1,UPI
+State Bank Of India,2023-07-31,03:15,127,3,UPI
+State Bank Of India,2023-08-31,07:41,133,2,UPI
+State Bank Of India,2023-09-30,01:59,158,1,UPI
+State Bank Of India,2023-10-31,08:26,174,1,IMPS
+State Bank Of India,2023-10-31,44:30,178,8,UPI
+State Bank Of India,2023-11-30,06:36,195,5,UPI
+State Bank Of India,2023-11-30,263:49,191,1,IMPS
+State Bank Of India,2023-12-31,02:42,219,2,UPI
+State Bank Of India,2024-02-29,04:16,255,5,UPI
+State Bank Of India,2024-03-31,01:34,272,2,UPI
+State Bank Of India,2024-03-31,12:37,286,2,IMPS
+State Bank Of India,2024-04-30,02:43,303,4,UPI
+State Bank Of India,2024-04-30,06:58,299,3,IMPS
+State Bank Of India,2024-05-31,02:05,313,2,UPI
+State Bank Of India,2024-06-30,00:32,328,1,UPI
+State Bank Of India,2024-07-31,00:39,351,1,UPI
+State Bank Of India,2024-08-31,00:40,390,1,UPI
+State Bank Of India,2024-09-30,07:15,400,6,UPI
+State Bank Of India,2024-10-31,20:10,416,14,UPI
+State Bank Of India,2024-11-30,01:18,424,1,UPI
+State Bank Of India,2024-12-31,07:30,451,4,UPI
+State Bank Of India,2025-01-31,08:02,455,1,AePS
+State Bank Of India,2025-01-31,11:01,470,4,UPI
+State Bank Of India,2025-01-31,12:38,460,1,IMPS
+State Bank Of India,2025-02-28,07:36,484,4,UPI
+State Bank Of India,2025-03-31,10:00,501,4,UPI
+State Bank Of India,2025-04-30,08:01,506,4,UPI
+State Bank Of India,2025-05-31,03:54,526,3,UPI
+State Bank Of India,2025-06-30,03:47,542,5,UPI
+State Bank Of India,2025-07-31,01:22,551,1,IMPS
+State Bank Of India,2025-07-31,06:55,548,6,UPI
+State Bank Of India,2025-08-31,03:29,573,4,UPI
+State Bank Of India,2025-09-30,01:10,580,1,IMPS
+State Bank Of India,2025-09-30,07:33,586,4,UPI
+State Bank Of India,2025-10-31,05:01,605,4,UPI
+State Bank Of India,2025-10-31,05:43,597,2,AePS
+State Bank Of India,2025-11-30,02:08,628,2,UPI
+State Bank Of India,2025-12-31,02:40,634,2,AePS
+State Bank Of India,2025-12-31,08:40,639,7,UPI
+State Bank Of India,2026-01-31,02:37,663,3,AePS
+State Bank Of India,2026-01-31,04:43,658,5,UPI
+State Bank Of India,2026-02-28,07:20,684,1,AePS
+State Bank Of India,2026-03-31,00:57,697,1,IMPS
+State Bank Of India,2026-03-31,01:19,698,2,UPI
+State Bank Of India,2026-04-30,01:33,715,1,AePS
+State Bank Of India,2026-05-31,00:58,719,1,NFS
+State Bank Of India,2026-05-31,03:41,721,1,AePS
+State Bank Of India,2026-05-31,04:03,733,2,UPI
+State Bank Of India,2026-06-30,01:05,739,1,AePS
+State Bank Of India,2026-06-30,01:06,734,1,AePS
+State Bank Of India,2026-06-30,01:12,750,1,IMPS
+State Bank Of India,2026-06-30,02:21,747,2,UPI
+State Bank Of India,2026-07-31,01:06,753,1,AePS
+State Bank Of India,2026-07-31,05:39,752,5,UPI
+State Bank Of India,2026-08-31,01:00,772,1,UPI
+State Bank Of India,2026-09-30,08:33,779,5,UPI
+Telangana Grameen Bank,2026-06-30,09:36,748,4,UPI
+Telangana Grameena Bank,2024-07-31,23:59,350,1,UPI
+Telangana Grameena Bank,2024-07-31,47:58,363,2,IMPS
+Telangana Grameena Bank,2025-06-30,02:30,541,1,UPI
+Telangana Grameena Bank,2025-08-31,02:19,572,1,UPI
+Telangana Grameena Bank,2026-01-31,03:13,656,1,UPI
+Telangana Grameena Bank,2026-04-30,01:40,710,1,UPI
+Telngana Gramin Bank,2024-08-31,17:12,381,1,IMPS
+UCO Bank,2023-03-31,01:06,37,1,UPI
+UCO Bank,2023-06-30,08:08,102,1,NFS
+UCO Bank,2023-06-30,11:26,105,2,UPI
+UCO Bank,2023-09-30,09:35,159,4,UPI
+UCO Bank,2023-11-30,02:53,210,2,UPI
+UCO Bank,2023-11-30,09:21,205,11,IMPS
+UCO Bank,2023-12-31,03:41,220,1,UPI
+UCO Bank,2024-01-31,08:15,233,4,UPI
+UCO Bank,2024-03-31,04:44,271,1,UPI
+UCO Bank,2024-06-30,01:48,326,1,UPI
+UCO Bank,2024-07-31,03:44,349,1,UPI
+UCO Bank,2024-09-30,09:30,405,1,UPI
+UCO Bank,2025-06-30,03:15,538,1,UPI
+UCO Bank,2025-09-30,01:21,593,1,UPI
+UCO Bank,2025-10-31,08:28,603,1,UPI
+UCO Bank,2026-04-30,02:12,712,1,UPI
+Ujjivan Small Finance Bank Limited,2023-10-31,03:11,189,1,UPI
+Ujjivan Small Finance Bank Limited,2025-07-31,03:28,545,1,UPI
+Union Bank Of India,2023-02-28,04:23,2,1,AePS
+Union Bank Of India,2023-02-28,05:40,4,6,UPI
+Union Bank Of India,2023-03-31,01:24,57,1,NFS
+Union Bank Of India,2023-03-31,01:24,63,2,UPI
+Union Bank Of India,2023-04-30,09:17,82,6,UPI
+Union Bank Of India,2023-05-31,02:33,85,2,UPI
+Union Bank Of India,2023-06-30,08:15,101,2,IMPS
+Union Bank Of India,2023-07-31,05:43,118,1,IMPS
+Union Bank Of India,2023-08-31,03:29,132,1,UPI
+Union Bank Of India,2023-09-30,02:29,160,3,UPI
+Union Bank Of India,2023-10-31,05:26,176,5,UPI
+Union Bank Of India,2023-10-31,06:10,173,1,IMPS
+Union Bank Of India,2023-12-31,00:57,221,1,UPI
+Union Bank Of India,2024-01-31,10:38,234,3,UPI
+Union Bank Of India,2024-02-29,06:10,268,1,NFS
+Union Bank Of India,2024-02-29,10:57,261,4,UPI
+Union Bank Of India,2024-03-31,14:31,275,5,UPI
+Union Bank Of India,2024-04-30,09:04,304,3,UPI
+Union Bank Of India,2024-05-31,01:04,311,1,UPI
+Union Bank Of India,2024-06-30,01:59,324,2,UPI
+Union Bank Of India,2024-08-31,04:36,382,2,UPI
+Union Bank Of India,2024-09-30,08:55,402,5,UPI
+Union Bank Of India,2025-01-31,04:53,471,3,UPI
+Union Bank Of India,2025-02-28,01:32,486,2,UPI
+Union Bank Of India,2025-04-30,03:13,505,3,UPI
+Union Bank Of India,2025-08-31,04:23,571,5,UPI
+Union Bank Of India,2025-11-30,01:11,613,2,UPI
+Union Bank Of India,2025-12-31,02:37,637,3,UPI
+Union Bank Of India,2026-01-31,00:54,667,1,UPI
+Union Bank Of India,2026-03-31,01:52,695,1,UPI
+Union Bank Of India,2026-07-31,00:39,764,1,UPI
+Union Bank Of India,2026-09-30,01:09,789,1,NFS
+Union Bank Of India,2026-09-30,03:20,781,2,UPI
+Utkarsh Small Finance Bank,2025-05-31,47:49,519,2,IMPS
+Uttar Pradesh Gramin Bank,2026-02-28,06:12,672,1,UPI
+Uttar Pradesh Gramin Bank,2026-03-31,45:14,687,6,UPI
+Uttar Pradesh Gramin Bank,2026-04-30,01:13,703,1,UPI
+Uttar Pradesh Gramin Bank,2026-05-31,19:45,732,5,UPI
+Uttar Pradesh Gramin Bank,2026-06-30,03:49,735,1,AePS
+Uttar Pradesh Gramin Bank,2026-06-30,07:13,749,2,UPI
+Uttar Pradesh Gramin Bank,2026-07-31,04:36,759,1,AePS
+Uttar Pradesh Gramin Bank,2026-08-31,02:37,771,1,UPI
+Uttarakhand Gameena Vikas Bank,2024-07-31,23:59,371,1,IMPS
+Vananchal Gramin Bank,2024-07-31,47:58,364,2,IMPS
+Vananchal Gramin Bank,2024-08-31,17:12,378,1,IMPS
+Yes Bank Ltd,2024-04-30,01:41,305,1,UPI
