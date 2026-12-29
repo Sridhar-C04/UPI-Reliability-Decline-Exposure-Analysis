@@ -28,7 +28,8 @@ A bank with a high decline rate but a small transaction base may have lower esti
 
 ### 1. UPI Overview
 
-![UPI Overview dashboard](screenshots/01-UPI-Overview.webp)
+<img width="933" height="602" alt="UPI Overview dashboard" src="https://github.com/user-attachments/assets/218cc5de-dc83-4254-941f-620eb060ba68" />
+
 
 - Monthly UPI transaction volume and value.
 - Number of banks live on UPI.
