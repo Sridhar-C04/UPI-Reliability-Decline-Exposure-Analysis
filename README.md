@@ -57,8 +57,7 @@ A bank with a high decline rate but a small transaction base may have lower esti
 - Bank downtime summary.
 
 ### 4. UPI Transaction Ecosystem
-
-<img width="675" height="433" alt="UPI Transaction Ecosystem dashboard" src="https://github.com/user-attachments/assets/a02a0d65-0331-47bb-88dd-cfcd7e28c46c" />
+<img width="932" height="607" alt="Screenshot 2026-12-29 140907" src="https://github.com/user-attachments/assets/850d1c1d-8266-4f8e-8b9e-8196e88bf463" />
 
 - Application transaction volume and value.
 - Top UPI applications and merchant categories.
