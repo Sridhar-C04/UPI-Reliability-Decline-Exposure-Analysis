@@ -38,7 +38,8 @@ A bank with a high decline rate but a small transaction base may have lower esti
 
 ### 2. Bank Reliability & Decline Exposure
 
-![Bank Reliability and Decline Exposure dashboard](screenshots/02-Bank-Reliability-Decline-Exposure.webp)
+<img width="936" height="600" alt="Bank Reliability and Decline Exposure dashboard" src="https://github.com/user-attachments/assets/ba333a81-14e3-421b-a717-b421560be7a5" />
+
 
 - Remitter transaction volume and weighted approval, business-decline, and technical-decline rates.
 - Top banks by estimated declined transaction volume.
@@ -47,7 +48,8 @@ A bank with a high decline rate but a small transaction base may have lower esti
 
 ### 3. Bank Downtime Analysis
 
-![Bank Downtime Analysis dashboard](screenshots/03-Bank-Downtime-Analysis.webp)
+<img width="932" height="603" alt="Bank Downtime Analysis dashboard" src="https://github.com/user-attachments/assets/6f7408d1-e9f3-4910-8473-0964ab7dc5d7" />
+
 
 - Total downtime hours, incident count, average downtime per incident, and banks with reported downtime.
 - Top banks by downtime duration and incident frequency.
@@ -56,7 +58,7 @@ A bank with a high decline rate but a small transaction base may have lower esti
 
 ### 4. UPI Transaction Ecosystem
 
-![UPI Transaction Ecosystem dashboard](screenshots/04-UPI-Transaction-Ecosystem.webp)
+<img width="675" height="433" alt="UPI Transaction Ecosystem dashboard" src="https://github.com/user-attachments/assets/a02a0d65-0331-47bb-88dd-cfcd7e28c46c" />
 
 - Application transaction volume and value.
 - Top UPI applications and merchant categories.
