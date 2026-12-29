@@ -62,6 +62,23 @@ A bank with a high decline rate but a small transaction base may have lower esti
 - P2P versus P2M transaction composition and P2M share.
 - Monthly application transaction trends.
 
+## Dashboard readings
+
+Values as displayed with all months selected. They are not yet verified against source files.
+
+| Measure | Displayed value |
+|---|---:|
+| Approval rate (remitter) | 91.82% |
+| Business decline rate | 7.53% |
+| Technical decline rate | 0.65% |
+| Banks live on UPI (Nov 2026) | 763 |
+| Banks with reported downtime | 76 |
+| Average downtime per incident | 4.00 hours |
+
+- State Bank of India shows the most estimated declined transactions.
+- State Bank of India also shows the most downtime hours (863) and incidents.
+- These are absolute counts, so a bank's size affects them. They do not rank service quality.
+
 ## Data sources and model scope
 
 The working Power BI model uses seven cleaned CSV data series:
@@ -80,7 +97,7 @@ The working Power BI model uses seven cleaned CSV data series:
 **Specific resource used:** [India Data Portal – NPCI resource](https://ckandev.indiadataportal.com/dataset/national-payments-corporation-of-india-npci/resource/ad7426e7-c6a5-4954-ade6-a8270d3408d7)  
 **Official reference/context:** [NPCI – UPI Product Statistics](https://www.npci.org.in/product/upi/product-statistics)
 
-The raw dataset was collected from the India Data Portal NPCI dataset and the linked resource above. The NPCI product-statistics page is included as an official reference/context source; it should not be described as the download location unless you also collected data directly from that page. Record the resource download date, file names, and any transformations in the repository so the work can be traced and reproduced.
+The raw data was collected from the India Data Portal resource above. The NPCI product statistics page is a reference for context.
 
 Coverage differs by series: bankwise performance was reviewed for 2020–2026, downtime for 2023–2026, and the short UPI summary for April–November 2026. These are not a common observation window unless filtered accordingly.
 
@@ -123,20 +140,16 @@ Rates should be weighted by transaction volume rather than calculated as a simpl
 
 ## Repository contents
 
-The suggested repository layout is:
-
 ```text
 .
 ├── README.md
 ├── dashboard/              # Power BI PBIX file
-├── screenshots/            # Four dashboard page screenshots (.webp)
-├── documentation/          # Project report PDF and presentation PPTX
-├── datasets/cleaned/       # Seven cleaned CSV datasets, if shareable
-├── dax/                    # DAX measure definitions
-└── methodology/            # Data dictionary and validation notes
+├── screenshots/            # Four dashboard pages
+├── documentation/          # Project report and presentation
+├── datasets/cleaned/       # Cleaned CSV datasets
+├── dax/                    # DAX measures
+└── methodology/            # Measure definitions
 ```
-
-Only add files that are available and that you have the right to share. Do not upload private credentials or restricted source data.
 
 ## Conclusion
 
