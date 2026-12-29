@@ -162,9 +162,3 @@ The four-page Power BI report brings together remitter-side UPI decline exposure
 **Sridhar C**  
 B.Tech – Information Technology  
 Independent Data Analytics Portfolio Project
-
----
-
-### Disclaimer
-
-This project is an independent educational and portfolio case study. It is not an official NPCI publication and does not represent an official evaluation of any bank, UPI application, or payment service provider.
